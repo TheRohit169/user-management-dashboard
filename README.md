@@ -2,6 +2,12 @@
 
 A responsive **User Management Dashboard** built with **React**, **Vite**, and **Axios**. The application allows users to view, search, filter, sort, add, edit, and delete user records using the JSONPlaceholder REST API.
 
+## Live Demo
+
+**Live Application:** https://user-management-dashboard-liart-ten.vercel.app/
+
+**GitHub Repository:** https://github.com/TheRohit169/user-management-dashboard
+
 ---
 
 # Project Overview
